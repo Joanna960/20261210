@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>3D 平台與城堡場景</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- 載入 p5.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+  <!-- 載入 Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- 載入老師全班共用伺服器上的 socket.io 與 mp.js（含容錯避免連線失敗時卡死） -->
+  <script src="https://cfchen58.synology.me:3443/socket.io/socket.io.js" onerror="console.warn('socket.io 載入失敗')"></script>
+  <script src="https://cfchen58.synology.me:3443/mp.js" onerror="console.warn('mp.js 載入失敗')"></script>
+</head>
+<body>
+  <script src="scene.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
